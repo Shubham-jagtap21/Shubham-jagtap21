@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Shubham Jagtap 👋
 
-<!--
-**Shubham-jagtap21/Shubham-jagtap21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 **Data Analyst** with 3+ years of experience turning raw data into actionable business insights.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧰 Tech Stack
+
+| Category | Tools |
+|---|---|
+| Languages | Python (Pandas, NumPy), SQL |
+| Visualization | Power BI, Tableau, Excel (Advanced) |
+| Databases | MySQL, PostgreSQL |
+| Analytics | EDA, Statistical Analysis, Time-Series Forecasting, DAX |
+| Tools | Jupyter Notebook, Power Query, Google Sheets |
+
+---
+
+## 📂 Projects
+
+### 🏭 Company Projects
+| Project | Domain | Tools |
+|---|---|---|
+| Sales Performance Dashboard | Retail | SQL, Power BI, Excel |
+| Manufacturing Performance Dashboard | Manufacturing | MySQL, Excel, Power BI, Tableau |
+| Financial Data Analysis & Forecasting | Banking | Python, SQL, Excel |
+
+### 🧪 Personal Projects
+| Project | Domain | Tools |
+|---|---|---|
+| [Zomato Restaurant Analytics](https://github.com/Shubham-jagtap21/Zomato-Restaurant-Analytics) | Food & Restaurant | SQL, Python, Power BI, Tableau |
+| [Bank Loan & Transaction Analysis](https://github.com/Shubham-jagtap21/Bank-Loan-Transaction-Analysis) | Banking & Finance | MySQL, Excel, Power BI, Tableau |
+
+---
+
+## 📊 Domain Experience
+✅ Retail &nbsp;&nbsp; ✅ Manufacturing &nbsp;&nbsp; ✅ Banking & Finance &nbsp;&nbsp; ✅ Food & Restaurant
+
+---
+
+## 📬 Connect with Me
+- 📧 Shubhamjagtap2103@gmail.com
