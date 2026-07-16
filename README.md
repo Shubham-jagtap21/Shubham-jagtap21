@@ -18,13 +18,6 @@
 
 ## 📂 Projects
 
-### 🏭 Company Projects
-| Project | Domain | Tools |
-|---|---|---|
-| Sales Performance Dashboard | Retail | SQL, Power BI, Excel |
-| Manufacturing Performance Dashboard | Manufacturing | MySQL, Excel, Power BI, Tableau |
-| Financial Data Analysis & Forecasting | Banking | Python, SQL, Excel |
-
 ### 🧪 Personal Projects
 | Project | Domain | Tools |
 |---|---|---|
