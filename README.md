@@ -1,7 +1,5 @@
 # Hi, I'm Shubham Jagtap 👋
 
-🎯 **Data Analyst** with 3+ years of experience turning raw data into actionable business insights.
-
 ---
 
 ## 🧰 Tech Stack
